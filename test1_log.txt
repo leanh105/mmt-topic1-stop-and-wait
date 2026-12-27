@@ -1,0 +1,20 @@
+[   2.5 ms] Sender  : Gui DATA seq=0 ('MSG_0') [lan 1]
+[  20.9 ms] Receiver: Nhan dung DATA seq=0 ('MSG_0') -> Ban giao tang ung dung
+[  31.2 ms] Sender  : Nhan ACK_0 hop le -> Chuyen sang goi tiep theo
+[  31.2 ms] Sender  : Gui DATA seq=1 ('MSG_1') [lan 1]
+[  39.2 ms] Channel : *** MAT GOI DATA seq=1 tren duong truyen ***
+[  89.7 ms] Sender  : HET THOI GIAN CHO (t_timeout = 50 ms) -> Truyen lai seq=1
+[ 108.5 ms] Receiver: Nhan dung DATA seq=1 ('MSG_1') -> Ban giao tang ung dung
+[ 118.7 ms] Sender  : Nhan ACK_1 hop le -> Chuyen sang goi tiep theo
+[ 118.7 ms] Sender  : Gui DATA seq=0 ('MSG_2') [lan 1]
+[ 137.0 ms] Receiver: Nhan dung DATA seq=0 ('MSG_2') -> Ban giao tang ung dung
+[ 137.0 ms] Channel : *** MAT GOI ACK_0 tren duong truyen ***
+[ 177.3 ms] Sender  : HET THOI GIAN CHO (t_timeout = 50 ms) -> Truyen lai seq=0
+[ 195.6 ms] Receiver: Phat hien goi TRUNG seq=0 -> Bo qua du lieu, gui lai ACK_0
+[ 205.9 ms] Sender  : Nhan ACK_0 hop le -> Chuyen sang goi tiep theo
+[ 206.0 ms] Sender  : Gui DATA seq=1 ('MSG_3') [lan 1]
+[ 214.0 ms] Channel : *** LOI BIT trong DATA seq=1 tren duong truyen ***
+[ 224.2 ms] Receiver: Nhan goi seq=1 BI LOI CHECKSUM -> Huy goi (khong gui ACK)
+[ 264.9 ms] Sender  : HET THOI GIAN CHO (t_timeout = 50 ms) -> Truyen lai seq=1
+[ 283.2 ms] Receiver: Nhan dung DATA seq=1 ('MSG_3') -> Ban giao tang ung dung
+[ 293.6 ms] Sender  : Nhan ACK_1 hop le -> Chuyen sang goi tiep theo
